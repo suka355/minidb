@@ -1,0 +1,12 @@
+# Compiled binaries & objects
+*.exe
+*.o
+*.obj
+*.out
+minidb
+test_minidb
+
+# MiniDB data & temp files
+*.mdb
+*.mdb.tmp
+*.tmp
